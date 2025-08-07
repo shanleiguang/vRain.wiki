@@ -1,8 +1,8 @@
 ### Windows
 - 下载安装 Strawberry Perl
 - 下载安装 ImageMagick-6.9.13-21-Q16-HDRI-x64-dll.rar（ImageMagick最新版本已经是v7，但cpan对应的Image::Magick在线安装可能报错）
-- 搜索下载ImageMagick-6.9.13对应的Perl模块压缩文件，本地编译安装该模块（perl Makefile.Pl; make; make install）
-- 用cpan在线安装其他Perl模块（PDF::Builder等）
+- 搜索下载 ImageMagick-6.9.13 对应的 Perl 模块压缩文件，本地编译安装该模块（perl Makefile.Pl; make; make install）
+- 用 cpan 在线安装其他 Per l模块（PDF::Builder等）
 
 ### MacOS  
 % sw_vers  
