@@ -32,7 +32,7 @@ vRain升級版，支持方圓文字底框、圈點批注新功能點，整段縮
 <img width="600" src="https://github.com/user-attachments/assets/48a8cd10-6836-4090-ac0f-9c83ef7c2dfa" />  
 <img width="600" src="https://github.com/user-attachments/assets/5468a4dc-17a7-4c3f-a036-89546fb36118" />
 
-### vGezi
+### vGezi 格子
 
 一些練字格子紙的製作腳本。
 
