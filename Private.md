@@ -7,7 +7,7 @@ vRain升級版，支持方圓文字底框、圈點批注新功能點，整段縮
 
 <img width="753" height="564" alt="截圖 2025-08-17 15 30 09" src="https://github.com/user-attachments/assets/a33b366f-83a8-4fa7-9d72-573d0900cfa7" />
 
-### [vModou墨斗](https://github.com/shanleiguang/vModouPreview)
+### [vModou 墨斗](https://github.com/shanleiguang/vModouPreview)
 
 命令行下的古籍刻本掃描图像變形糾正工具，針對性強，足夠簡單和實用。
 
@@ -25,7 +25,7 @@ vRain升級版，支持方圓文字底框、圈點批注新功能點，整段縮
 
 <img width="667" height="502" alt="截圖 2025-08-17 15 08 17" src="https://github.com/user-attachments/assets/8b8f4337-f2a3-4897-b0ef-91a42fb20ecf" />
 
-### vSancai 三才日記本
+### vSancai 天地人三才日記本
 
 - 天上日月星辰的運行，地上四季節氣的變換，再加上個人的生辰八字和日常紀錄，定製完全屬於中國人自己的日記本。
 - 可打印後裝訂手寫，也帶有數字化記錄腳本，方便網路分享。
