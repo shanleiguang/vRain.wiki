@@ -17,16 +17,19 @@ vRain升級版，支持方圓文字底框、圈點批注新功能點，整段縮
 
 為自己的攝影作品添加帶攝影參數等信息邊框。自動讀取相片EXIF信息，包括相機型號、鏡頭型號、攝影參數（光圈快門ISO）等。添加個性簽名備注等文字。
 
-<img width="600" src="https://github.com/user-attachments/assets/e64b0db6-32de-4945-bfc0-9fdd6f88b531" />
+<img width="600" src="https://github.com/user-attachments/assets/e64b0db6-32de-4945-bfc0-9fdd6f88b531" />  
 
 ### 月曆、筆記本、練字紙
 
-- 天上日月星辰的運行，地上四季節氣的變換，再加上個人的行程日記，定製完全屬於中國人自己的日記本。可打印後裝訂手寫，也可生成圖片，方便網路分享。
-<img width="600" src="https://github.com/user-attachments/assets/48a8cd10-6836-4090-ac0f-9c83ef7c2dfa" />  
-<img width="600" src="https://github.com/user-attachments/assets/5468a4dc-17a7-4c3f-a036-89546fb36118" />
 - 古籍風格農曆月曆製作工具。带農曆、公曆、星期、节气和月相信息，可自定义座右铭。可作为墨水屏阅读器屏保或打印使用。
 
 <img width="600" src="https://github.com/user-attachments/assets/8b8f4337-f2a3-4897-b0ef-91a42fb20ecf" />
+
+- 天上日月星辰的運行，地上四季節氣的變換，再加上個人的行程日記，定製完全屬於中國人自己的日記本。可打印後裝訂手寫，也可生成圖片，方便網路分享。
+
+<img width="600" src="https://github.com/user-attachments/assets/48a8cd10-6836-4090-ac0f-9c83ef7c2dfa" />  
+<img width="600" src="https://github.com/user-attachments/assets/5468a4dc-17a7-4c3f-a036-89546fb36118" />
+
 
 - 一些練字格子紙的製作腳本。
 
