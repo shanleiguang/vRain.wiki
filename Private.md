@@ -19,14 +19,15 @@ vRain升級版，支持方圓文字底框、圈點批注新功能點，整段縮
 
 <img width="600" src="https://github.com/user-attachments/assets/e64b0db6-32de-4945-bfc0-9fdd6f88b531" />  
 
-### 月曆、筆記本、練字紙
+### 農曆月曆、三才日記本、格子練字紙
 
 - 古籍風格農曆月曆製作工具。带農曆、公曆、星期、节气和月相信息，自定义座右铭。可作为墨水屏阅读器屏保或打印。
 
 <img width="600" src="https://github.com/user-attachments/assets/8b8f4337-f2a3-4897-b0ef-91a42fb20ecf" />
 
-- 天上日月星辰的運行，地上四季節氣的變換，再加上個人的行程日記，定製完全屬於中國人自己的日記本。可打印後裝訂手寫，也可生成圖片，方便網路分享。
+- 天上日月星辰的運行，地上四季節氣的變換，再加上個人行跡日記，天地人三才會聚，定製完全屬於中國人自己的日記本。可打印後裝訂手寫，也可生成圖片，方便網路分享。
 
+<img width="600" src="https://github.com/user-attachments/assets/f6be376e-6419-4646-b294-e162544896db" />  
 <img width="600" src="https://github.com/user-attachments/assets/48a8cd10-6836-4090-ac0f-9c83ef7c2dfa" />  
 <img width="600" src="https://github.com/user-attachments/assets/5468a4dc-17a7-4c3f-a036-89546fb36118" />
 
