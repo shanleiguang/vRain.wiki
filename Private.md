@@ -7,7 +7,7 @@ vRain升級版，支持方圓文字底框、圈點批注新功能點，整段縮
 
 <img width="600" src="https://github.com/user-attachments/assets/a33b366f-83a8-4fa7-9d72-573d0900cfa7" />
 
-### [vModou 墨斗](https://github.com/shanleiguang/vModou)，現已開放
+### [vModou 墨斗](https://github.com/shanleiguang/vModou)，已公開
 
 墨斗是中國木工傳統行業的常用工具，通常用來打線和測量。圖像變形糾正，正是基於一系列測量得到適當的變形參數，然後交給計算機圖像算法執行。受此啟發，作此工具，針對古籍刻本掃描圖像的特點，先是找對四角頂點，頂點之間就是邊長，以其中一個頂點為參照，按照邊長不變條件，通過勾股定理計算變形後新頂點坐標，然後做新舊頂點之間的線型變形。命令行下的古籍刻本掃描图像變形糾正工具，針對性強，足夠簡單和實用。
 
