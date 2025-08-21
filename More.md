@@ -1,9 +1,10 @@
 
-### vRain 更新計劃
+### [vYinn 殷人](https://github.com/shanleiguang/vYinn)
 
-支持方圓文字底框、圈點批注新功能點，整段縮進、批量欽印等腳本優化，以及更多特色背景圖，讓做出的古籍電子書更加的古香古色。
+vYinn是一款中文古籍電子印章設計和製作工具。
 
-<img width="600" src="https://github.com/user-attachments/assets/a33b366f-83a8-4fa7-9d72-573d0900cfa7" />
+<img width="600" src="https://github.com/user-attachments/assets/01422d1d-24aa-4b96-8244-6dac0d0dc12c" />
+
 
 ### [vModou 墨斗](https://github.com/shanleiguang/vModou)
 
@@ -18,8 +19,7 @@
 - 不是示意圖，是根據日期、節氣計算的動態更新圖。
 - 可打印後裝訂手寫，也可生成圖文方便網路分享。
 
-<img width="600" src="https://github.com/user-attachments/assets/370fdc56-7906-4032-a30f-da46835eacec" />  
-<img width="600" src="https://github.com/user-attachments/assets/5468a4dc-17a7-4c3f-a036-89546fb36118" />
+<img width="600" src="https://github.com/user-attachments/assets/370fdc56-7906-4032-a30f-da46835eacec" />    
 
 ### vBorder 邊（代碼整理中）
 
