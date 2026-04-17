@@ -6,15 +6,14 @@
 
 ### MacOS  
 
-1.下载源码（请替换为最新版本号）
-wget https://imagemagick.org/archive/ImageMagick-7.1.1-34.tar.gz
-tar -xzf ImageMagick-7.1.1-34.tar.gz
-cd ImageMagick-7.1.1-34
-
-2.配置编译参数，这里同时安装了核心库和Perl模块
-./configure --with-perl
-make
-sudo make install
+- 下载源码（请替换为最新版本号）
+- wget https://imagemagick.org/archive/ImageMagick-7.1.1-34.tar.gz
+- tar -xzf ImageMagick-7.1.1-34.tar.gz
+- cd ImageMagick-7.1.1-34
+- 配置编译参数，这里同时安装了核心库和Perl模块
+- ./configure --with-perl
+- make
+- sudo make install
 
 3.example
 
